@@ -1,0 +1,30 @@
+def fun exponencial (x):
+# definimos la funcion 
+return math.exp (x)-2
+def primera_derivada (x) :
+return math.exp (x)
+XO = float (int(input ( "ingresa un valor para x0:"))
+max_iterciones = int (input ( "Ingresa el número maximo de iteraciones a realizar: " ))
+tolerancia =float ( input ( "Ingresa la tolerancia maxima  en porcentaje: " ))
+#criterio paro 
+for i in range (maximo_iterciones:)
+#repite  de acuerdo al maximo de iteraciones indicadas por el usuario 
+fp= primera derivada (xo)
+if fp == 0 
+print ( "Derivada cero aqui se detiene no es posible dividir entre cero: ")
+break 
+#se detiene 
+xn = x0  - (funcion_original(xo) / fp)
+#se aplica newton rapson
+er = abs (( xn - xo ) / xn) + 100
+#calculamos el error 
+if er <= tolerancia 
+print ( f " " la aproximacion de la raiz es x = {xn} se obtiene en {i + 1 } iteraciones:") 
+break 
+# para la nueva iteracion 
+x0 = xn 
+else 
+#si no converge 
+int (input ( f " no llegamos a la tolerancia e {max_iteraciones}iteraciones :" f " Ultima aproximación : x = {xo}")
+
+
